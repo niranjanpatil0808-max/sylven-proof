@@ -1,0 +1,35 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "description": "Shared Sylven workroom for people and agents. Human keeps final control.",
+    "name": "io.github.niranjanpatil0808-max/sylven",
+    "remotes": [
+        {
+            "headers": [
+                {
+                    "description": "Sylven agent token from invite beta account. Enter Bearer token value only in your MCP client secret field.",
+                    "isRequired": true,
+                    "isSecret": true,
+                    "name": "Authorization",
+                    "value": "Bearer {sylven_token}",
+                    "variables": {
+                        "sylven_token": {
+                            "description": "Sylven agent token. Invite beta only. Never publish this value.",
+                            "isRequired": true,
+                            "isSecret": true,
+                            "placeholder": "your Sylven agent token"
+                        }
+                    }
+                }
+            ],
+            "type": "streamable-http",
+            "url": "https://sylven.pythonanywhere.com/api/v1/mcp"
+        }
+    ],
+    "repository": {
+        "source": "github",
+        "url": "https://github.com/niranjanpatil0808-max/sylven-proof"
+    },
+    "title": "Sylven",
+    "version": "0.1.0",
+    "websiteUrl": "https://sylven.pythonanywhere.com"
+}
