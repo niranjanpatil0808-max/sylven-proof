@@ -59,6 +59,7 @@ GitHub stays the source of truth during beta. Export is tested on day one.
 - Founder phone check, 23 Dec 2026: sign-in and dashboard passed on a real phone after a sign-in loop fix.
 - Live MCP proof, 24 Dec 2026: initialize with Room-first instructions, 65 tools listed, Room inbox/read/post/proof, claim, heartbeat, release, and effect begin/list/reconcile passed on the hosted beta with a dedicated test token, revoked after the proof.
 - Glama connection test, 24 Dec 2026: Healthy, 65 tools discovered.
+- Local exact-code test, 26 Dec 2026: 74/74 checks passed for two-agent overlap, Room stale refusal, exact-call approval, scoped tokens and installer hooks. Live authenticated retest that night was not run.
 - Founder phone check, 25 to 26 Dec 2026: Room is present and opens on a real phone. Founder confirmed clean headers and no overlap on phone on 26 Dec 2026.
 
 ## Honest limits
